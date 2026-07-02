@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Creatur — Disco Pub &amp; Ludoteca | Desio (MB)</title>
+<meta name="description" content="Dr. Creatur, Disco Pub e Ludoteca 2.0 a Desio (MB). Griglia, pizza, birre di qualità, musica live e giochi da tavolo. Specialista in Miracoli, dal bancone di Martino.">
+
+<!-- Favicon inline, nessun file extra necessario -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BA%3C/text%3E%3C/svg%3E">
+
+<!-- Font: Anton (titoli), Special Elite (etichette/ricetta), Manrope (corpo), Permanent Marker (firma) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Special+Elite&family=Permanent+Marker&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Dati strutturati per SEO locale -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarOrPub",
+  "name": "Dr. Creatur Disco Pub",
+  "image": "",
+  "@id": "https://www.drcreatur.it",
+  "url": "https://www.drcreatur.it",
+  "telephone": "+39-0362-000000",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via Lampugnani 119",
+    "addressLocality": "Desio",
+    "addressRegion": "MB",
+    "postalCode": "20832",
+    "addressCountry": "IT"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 45.6194, "longitude": 9.2103 },
+  "servesCuisine": ["Grigliata", "Pizza", "Birreria"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "18:00", "closes": "02:00" }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- La "linea vitale": barra fissa, funge da scroll-progress e da filo narrante -->
+<div class="heartbeat-bar" id="heartbeatBar" aria-hidden="true">
+  <div class="heartbeat-track">
+    <div class="heartbeat-fill" id="heartbeatFill"></div>
+    <div class="heartbeat-blip" id="heartbeatBlip"></div>
+  </div>
+</div>
+
+<a class="skip-link" href="#main">Vai al contenuto</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="logo">Dr. Creatur<span class="logo-dot">.</span></a>
+    <nav class="nav" id="mainNav" aria-label="Navigazione principale">
+      <a href="#chi-siamo">Il Locale</a>
+      <a href="#anime">Le Tre Anime</a>
+      <a href="#eventi">Eventi</a>
+      <a href="#menu">Menu</a>
+      <a href="#dove">Dove Siamo</a>
+      <a href="#dove" class="nav-cta">Prenota</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Apri il menu di navigazione">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="brick-wall"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow">Aperto dal tramonto in poi</p>
+      <h1 class="neon-sign">
+        <span class="neon-line neon-line-1">DR.</span>
+        <span class="neon-line neon-line-2">CREATUR</span>
+      </h1>
+      <p class="hero-payoff">Specialista in Miracoli.</p>
+      <p class="hero-copy">
+        Griglia che scoppietta, birre che meritano un brindisi, un palco che trema e un tavolo sempre pronto
+        per un'altra partita. La cura di Martino per ogni serata storta — a Desio, dal bancone di sempre.
+      </p>
+      <div class="hero-cta">
+        <a href="#eventi" class="btn btn-primary">Scopri gli Eventi</a>
+        <a href="#menu" class="btn btn-ghost">Sfoglia il Menu</a>
+      </div>
+      <p class="hero-rating">
+        <span class="stars" aria-hidden="true">★★★★☆</span>
+        4.4 / 5 — quasi 300 pazienti soddisfatti su Google
+      </p>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span> scorri</div>
+  </section>
+
+  <!-- ================= CHI SIAMO / LA DIAGNOSI ================= -->
+  <section class="diagnosi" id="chi-siamo">
+    <div class="container">
+      <div class="diagnosi-grid">
+        <div class="diagnosi-text reveal">
+          <p class="eyebrow eyebrow-dark">La diagnosi</p>
+          <h2 class="section-title">Benvenuti nell'ambulatorio di Martino</h2>
+          <p>
+            Al bancone trovi sempre la stessa faccia, ed è un bene: è quella di Martino, il nostro
+            oste-sciamano, capace di ricordarsi il tuo cocktail preferito anche se l'ultima volta
+            sei venuto vestito da alieno. Qui dentro il tempo si allunga: si chiacchiera, si gioca,
+            si ride forte, e se il tavolo giusto non c'è... lo troviamo lo stesso.
+          </p>
+          <p>
+            D'estate la veranda si apre come un sipario: aria buona, luci calde, birra fresca.
+            Tutto il resto — playlist, umore, atmosfera — lo prescriviamo su misura, caso per caso.
+          </p>
+          <p class="signature">— Ordinario, qui, è vietato. <span>Martino</span></p>
+        </div>
+        <div class="diagnosi-card reveal" aria-hidden="true">
+          <div class="prescrizione">
+            <p class="prescrizione-header">Ricetta N° 001</p>
+            <ul class="prescrizione-list">
+              <li>1 bancone sempre presidiato</li>
+              <li>300 recensioni, 4.4 stelle</li>
+              <li>Dosi generose di ironia</li>
+              <li>Nessuna serata uguale all'altra</li>
+            </ul>
+            <p class="prescrizione-stamp">APPROVATO</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LE TRE ANIME ================= -->
+  <section class="anime" id="anime">
+    <div class="container">
+      <p class="eyebrow">Il formulario del locale</p>
+      <h2 class="section-title section-title-center">Le Tre Anime del Dr. Creatur</h2>
+
+      <div class="anime-grid">
+        <article class="anima-card reveal">
+          <div class="anima-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 28h32l-3 22a4 4 0 0 1-4 3.5H23a4 4 0 0 1-4-3.5L16 28Z"/>
+              <path d="M20 28c0-8 5-16 12-16s12 8 12 16"/>
+              <path d="M24 36h16M23 43h18"/>
+            </svg>
+          </div>
+          <p class="anima-eyebrow">Formula N°1</p>
+          <h3>Food &amp; Beer</h3>
+          <p>
+            Carne che sfrigola, pizza croccante fuori e morbida dentro, birre scelte da chi le beve
+            sul serio — non solo da chi le vende. Materia prima vera, porzioni che non fanno stare
+            zitti, un menu che cambia umore con le stagioni.
+          </p>
+          <ul class="anima-list">
+            <li>Griglia alla brace ogni sera</li>
+            <li>Pizze in pala, impasto lungo</li>
+            <li>Birre artigianali e spillate al meglio</li>
+            <li>Veranda estiva coperta</li>
+          </ul>
+        </article>
+
+        <article class="anima-card anima-card-live reveal" id="anima-live">
+          <div class="anima-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="22" cy="46" r="7"/>
+              <path d="M29 46V16l22-6v24"/>
+              <circle cx="44" cy="34" r="7"/>
+            </svg>
+          </div>
+          <p class="anima-eyebrow">Formula N°2</p>
+          <h3>Live Music</h3>
+          <p>
+            Ogni settimana saliamo sul palco band emergenti, cover band scatenate e qualche outsider
+            che merita solo di essere ascoltato ad alto volume. Qui non si sta in silenzio: si canta
+            a squarciagola, anche stonando.
+          </p>
+          <ul class="anima-list">
+            <li>Live set ogni settimana</li>
+            <li>Generi diversi ad ogni data</li>
+            <li>Acustica curata, palco vero</li>
+            <li>Ingresso libero (salvo eventi speciali)</li>
+          </ul>
+        </article>
+
+        <article class="anima-card reveal">
+          <div class="anima-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="10" y="10" width="20" height="20" rx="4"/>
+              <circle cx="16" cy="16" r="1.6" fill="currentColor" stroke="none"/>
+              <circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none"/>
+              <path d="M40 14 54 28 40 42 26 28Z"/>
+              <path d="M18 54a10 10 0 0 1 20 0"/>
+            </svg>
+          </div>
+          <p class="anima-eyebrow">Formula N°3</p>
+          <h3>Ludoteca 2.0</h3>
+          <p>
+            Oltre 150 giochi da tavolo in scaffale, dai grandi classici alle ultime uscite. Tornei
+            improvvisati, sfide a colpi di dadi e strategia fino a tarda notte: qui il game over
+            non esiste, si ricomincia.
+          </p>
+          <ul class="anima-list">
+            <li>Oltre 150 giochi disponibili</li>
+            <li>Serate a tema: quiz, GdR, tornei</li>
+            <li>Spiegazioni no-stress per i giochi nuovi</li>
+            <li>Tavoli riservabili per gruppi</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PALINSESTO EVENTI ================= -->
+  <section class="eventi" id="eventi">
+    <div class="container">
+      <p class="eyebrow eyebrow-dark">Il palinsesto</p>
+      <h2 class="section-title">Prossime Terapie d'Urto</h2>
+      <p class="section-lead">
+        Ogni settimana una scusa nuova per uscire di casa. Salva la data — al resto pensiamo noi.
+      </p>
+
+      <div class="eventi-list reveal" id="eventiList">
+        <!-- Le card evento vengono generate da script.js a partire dall'array `events` -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU / IL FORMULARIO ================= -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <p class="eyebrow">Il formulario</p>
+      <h2 class="section-title section-title-center">Il Menu</h2>
+      <p class="section-lead section-lead-center">
+        Ricette semplici, ingredienti veri. Scegli la categoria, il resto è questione di appetito.
+      </p>
+
+      <div class="menu-tabs" role="tablist" aria-label="Categorie di menu" id="menuTabs">
+        <button role="tab" aria-selected="true" aria-controls="panel-griglia" id="tab-griglia" class="menu-tab active" data-target="panel-griglia">Griglia</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-pizze" id="tab-pizze" class="menu-tab" data-target="panel-pizze">Pizze</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-birre" id="tab-birre" class="menu-tab" data-target="panel-birre">Birre</button>
+        <button role="tab" aria-selected="false" aria-controls="panel-drink" id="tab-drink" class="menu-tab" data-target="panel-drink">Drink</button>
+      </div>
+
+      <div class="menu-panels">
+        <div id="panel-griglia" role="tabpanel" aria-labelledby="tab-griglia" class="menu-panel active">
+          <dl class="menu-list">
+            <div class="menu-item"><dt>Costine BBQ<span class="menu-price">€14</span></dt><dd>Cotte lente, glassa affumicata, patate al forno.</dd></div>
+            <div class="menu-item"><dt>Burger Dr. Creatur<span class="menu-price">€13</span></dt><dd>Doppio smash, cheddar fuso, bacon, salsa segreta della casa.</dd></div>
+            <div class="menu-item"><dt>Grigliata Mista<span class="menu-price">€17</span></dt><dd>Salsiccia, costine, pancetta, verdure di stagione.</dd></div>
+            <div class="menu-item"><dt>Alette "Febbre Alta"<span class="menu-price">€9</span></dt><dd>Piccanti come una diagnosi sbagliata. Avvisati.</dd></div>
+          </dl>
+        </div>
+        <div id="panel-pizze" role="tabpanel" aria-labelledby="tab-pizze" class="menu-panel" hidden>
+          <dl class="menu-list">
+            <div class="menu-item"><dt>Margherita<span class="menu-price">€7</span></dt><dd>Pomodoro, fiordilatte, basilico fresco.</dd></div>
+            <div class="menu-item"><dt>Diavola<span class="menu-price">€8.5</span></dt><dd>Salame piccante, pomodoro, mozzarella.</dd></div>
+            <div class="menu-item"><dt>Boscaiola<span class="menu-price">€9.5</span></dt><dd>Funghi, salsiccia, mozzarella, un filo di panna.</dd></div>
+            <div class="menu-item"><dt>Pizza "Miracolo"<span class="menu-price">€11</span></dt><dd>Gorgonzola, noci, miele, speck croccante.</dd></div>
+          </dl>
+        </div>
+        <div id="panel-birre" role="tabpanel" aria-labelledby="tab-birre" class="menu-panel" hidden>
+          <dl class="menu-list">
+            <div class="menu-item"><dt>Bionda Lombarda<span class="menu-price">€5.5</span></dt><dd>Chiara, beverina, bella secca in chiusura.</dd></div>
+            <div class="menu-item"><dt>Rossa d'Abbazia<span class="menu-price">€6</span></dt><dd>Note di caramello e frutta matura.</dd></div>
+            <div class="menu-item"><dt>IPA del Sabotatore<span class="menu-price">€6.5</span></dt><dd>Luppolata, agrumata, non fa sconti.</dd></div>
+            <div class="menu-item"><dt>Weiss al Frumento<span class="menu-price">€6</span></dt><dd>Torbida, note di banana e chiodi di garofano.</dd></div>
+          </dl>
+        </div>
+        <div id="panel-drink" role="tabpanel" aria-labelledby="tab-drink" class="menu-panel" hidden>
+          <dl class="menu-list">
+            <div class="menu-item"><dt>Spritz Creatur<span class="menu-price">€6</span></dt><dd>Il classico, con un twist segreto in infusione.</dd></div>
+            <div class="menu-item"><dt>Gin Tonic Ludico<span class="menu-price">€7</span></dt><dd>Gin botanico, tonica premium, scorza d'arancia.</dd></div>
+            <div class="menu-item"><dt>Analcolico "Dado da 20"<span class="menu-price">€5</span></dt><dd>Frutta fresca, zenzero, un tiro di fortuna garantito.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOVE SIAMO ================= -->
+  <section class="dove" id="dove">
+    <div class="container dove-grid">
+      <div class="dove-info reveal">
+        <p class="eyebrow">Dove trovare il miracolo</p>
+        <h2 class="section-title">Vieni a farti visitare</h2>
+        <address>
+          <p><strong>Dr. Creatur Disco Pub</strong><br>Via Lampugnani 119, 20832 Desio (MB)</p>
+        </address>
+        <dl class="orari">
+          <div><dt>Mar – Dom</dt><dd>18:00 – 02:00</dd></div>
+          <div><dt>Lunedì</dt><dd>Chiuso (anche i miracoli riposano)</dd></div>
+        </dl>
+        <div class="dove-cta">
+          <a href="tel:+390362000000" class="btn btn-primary">Chiama per prenotare</a>
+          <a href="https://www.google.com/maps?q=Via+Lampugnani+119,+Desio+MB" target="_blank" rel="noopener" class="btn btn-ghost">Apri in Google Maps</a>
+        </div>
+        <div class="social-links" aria-label="Social del locale">
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 8h-2a2 2 0 0 0-2 2v3H9v3h2v6h3v-6h2.5l.5-3H14v-2a1 1 0 0 1 1-1h2V8Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="dove-map reveal">
+        <iframe
+          title="Mappa Dr. Creatur, Via Lampugnani 119, Desio"
+          src="https://www.google.com/maps?q=Via+Lampugnani+119,+Desio+MB&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-signature">Specialista in Miracoli <span>— Martino</span></p>
+    <p class="footer-meta">Dr. Creatur Disco Pub · Via Lampugnani 119, Desio (MB) · P.IVA 00000000000</p>
+    <p class="footer-credits">Sito sviluppato con ♥ (e qualche animazione di troppo).</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
